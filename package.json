@@ -1,0 +1,21 @@
+{
+  "name": "@barry-43-lev/string-toolkit",
+  "version": "0.0.1",
+  "description": "Simple String-Manipulation Library",
+  "keywords": [
+    "string",
+    "manipulation",
+    "snake-case",
+    "utility"
+  ],
+  "license": "MIT",
+  "author": "barry-43-lev <if24b007@technikum-wien.at>",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
